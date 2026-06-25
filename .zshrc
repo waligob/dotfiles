@@ -6,6 +6,7 @@ fi
 export PATH="/opt/homebrew/bin:$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
 
 export ZSH="$HOME/.oh-my-zsh"
+export VIRTUAL_ENV_DISABLE_PROMPT=1
 
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
 
